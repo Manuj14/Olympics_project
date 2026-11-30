@@ -1,0 +1,16 @@
+{
+	"name": "manujolympicsfactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "4040f80d-b065-48a7-a51d-2004acd054b8",
+		"tenantId": "35dcf895-b9ba-4190-8d24-132fd532be63"
+	}
+}

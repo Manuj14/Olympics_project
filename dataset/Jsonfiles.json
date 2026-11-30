@@ -1,0 +1,20 @@
+{
+	"name": "Jsonfiles",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "Ls_datalake",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Json",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "jsonformatter.txt",
+				"fileSystem": "bronze"
+			}
+		},
+		"schema": {}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
